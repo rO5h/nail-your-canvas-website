@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nail Your Canvas</title>
+<meta name="description" content="A string art game for PC by Whoopee Interactive. Hammer nails, wrap thread and hang your art on the wall. Expected late 2027.">
+<meta property="og:title" content="Nail Your Canvas">
+<meta property="og:description" content="Hammer nails, wrap thread and hang your art on the wall.">
+<meta property="og:image" content="images/shot-2.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="board">
+    <h1><span class="sr">Nail Your Canvas</span><svg id="title" aria-hidden="true"></svg></h1>
+  </div>
+  <p class="lead">A cosy string art game. Hammer in the nails, wrap your thread around them, and hang what you make on the wall.</p>
+  <p class="release">Coming to PC, late 2027</p>
+  <p class="actions">
+    <a class="btn" href="#trailer">Watch the trailer</a>
+    <a class="btn alt" id="wishlist" hidden>Wishlist on Steam</a>
+  </p>
+  <img id="hero" class="frame" alt="Finished string art boards hanging on a wall">
+</header>
+
+<main>
+  <section id="trailer">
+    <h2>Trailer</h2>
+    <div id="video" class="frame video"></div>
+  </section>
+
+  <section class="about">
+    <h2>Make it, then hang it</h2>
+    <div class="cols">
+      <div><h3>Hammer</h3><p>Place nails wherever your design needs them. Mirror them for perfect symmetry.</p></div>
+      <div><h3>Thread</h3><p>Run thread from nail to nail and pick its colour, thickness and height. Changed your mind? Undo.</p></div>
+      <div><h3>Display</h3><p>Save your boards and hang them up in your own gallery.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Screenshots</h2>
+    <div id="shots" class="shots"></div>
+  </section>
+
+  <section>
+    <h2>More games from Whoopee Interactive</h2>
+    <ul id="games" class="games"></ul>
+    <p><a href="https://store.steampowered.com/curator/44698094-Whoopee-Interactive/">See them all on Steam</a></p>
+  </section>
+
+  <section class="contact">
+    <h2>Say hello</h2>
+    <p>For press, feedback or playtesting, email <a href="mailto:roshan.shaffeq@gmail.com">roshan.shaffeq@gmail.com</a></p>
+  </section>
+</main>
+
+<footer>
+  <p>Whoopee Interactive, Auckland, New Zealand. Made with Unity.</p>
+</footer>
+
+<dialog id="viewer"><img alt=""><form method="dialog"><button class="btn">Close</button></form></dialog>
+<script src="script.js"></script>
+</body>
+</html>
